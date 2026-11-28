@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wonder Science - Year 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Wonder Science home">
+        <span class="brand-mark">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M24 7v34M7 24h34" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="24" cy="24" r="6" fill="currentColor"/>
+            <circle cx="24" cy="24" r="15" fill="none" stroke="currentColor" stroke-width="3" opacity=".35"/>
+          </svg>
+        </span>
+        <span>Wonder Science</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button class="nav-item active" type="button" data-section="learn">Learn</button>
+        <button class="nav-item" type="button" data-section="activities">Activities</button>
+        <button class="nav-item" type="button" data-section="progress">Progress</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        </button>
+        <div class="streak" aria-label="7 day streak">
+          <span class="streak-flame">🔥</span>
+          <span>7</span>
+        </div>
+        <button class="profile-button" type="button" aria-label="Open profile">AJ</button>
+      </div>
+    </header>
+
+    <section class="page-heading">
+      <div>
+        <p class="eyebrow">6 to 7 years</p>
+        <h1>Year 2 Science</h1>
+      </div>
+      <button class="topic-button" type="button" id="topicButton">
+        <span class="topic-dots" aria-hidden="true">•••</span>
+        All topics
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg>
+      </button>
+    </section>
+
+    <section class="topic-strip" aria-label="Science topics">
+      <button class="topic-chip active" type="button" data-topic="all">
+        <span class="chip-icon">✦</span>
+        All
+      </button>
+      <button class="topic-chip" type="button" data-topic="plants">
+        <span class="chip-icon leaf">☘</span>
+        Plants
+      </button>
+      <button class="topic-chip" type="button" data-topic="animals">
+        <span class="chip-icon animal">●</span>
+        Animals
+      </button>
+      <button class="topic-chip" type="button" data-topic="materials">
+        <span class="chip-icon cube">◆</span>
+        Materials
+      </button>
+      <button class="topic-chip" type="button" data-topic="space">
+        <span class="chip-icon star">★</span>
+        Space
+      </button>
+    </section>
+
+    <section class="continue-card" id="continueCard">
+      <div class="continue-copy">
+        <p class="card-kicker"><span></span> Continue learning</p>
+        <h2>Growing and changing</h2>
+        <p class="lesson-meta">Plants &amp; animals <b>•</b> 4 of 6 lessons</p>
+        <button class="continue-button" type="button" id="continueButton">
+          <span class="play-icon">▶</span>
+          Continue lesson
+        </button>
+      </div>
+      <div class="continue-art" aria-label="Illustration of a plant and sun">
+        <div class="sun">
+          <span class="sun-face">⌣</span>
+        </div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="plant">
+          <div class="stem"></div>
+          <div class="leaf leaf-left"></div>
+          <div class="leaf leaf-right"></div>
+          <div class="flower"><span></span></div>
+        </div>
+        <div class="ground"></div>
+      </div>
+    </section>
+
+    <section class="lessons-section">
+      <div class="section-heading">
+        <h2>Explore lessons</h2>
+        <button type="button" id="viewAll">View all <span>→</span></button>
+      </div>
+
+      <div class="lesson-grid" id="lessonGrid">
+        <article class="lesson-card" data-topic="plants">
+          <div class="lesson-preview preview-plants">
+            <div class="preview-sun"></div>
+            <div class="seedling">
+              <div class="seedling-stem"></div>
+              <div class="seedling-leaf one"></div>
+              <div class="seedling-leaf two"></div>
+              <div class="seedling-pot"></div>
+            </div>
+            <span class="status-badge">In progress</span>
+          </div>
+          <div class="lesson-content">
+            <p class="lesson-category">Plants</p>
+            <h3>Growing and changing</h3>
+            <div class="progress-row">
+              <div class="progress-track"><span style="width:67%"></span></div>
+              <span>4/6</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="lesson-card" data-topic="animals">
+          <div class="lesson-preview preview-animals">
+            <div class="habitat-sky"></div>
+            <div class="habitat-hill"></div>
+            <div class="habitat-animal">
+              <div class="animal-head">
+                <span class="ear left"></span><span class="ear right"></span>
+                <span class="eye left"></span><span class="eye right"></span>
+                <span class="nose"></span>
+              </div>
+              <div class="animal-body"></div>
+            </div>
+            <span class="status-badge complete"><span>✓</span> Complete</span>
+          </div>
+          <div class="lesson-content">
+            <p class="lesson-category">Animals</p>
+            <h3>Where animals live</h3>
+            <div class="progress-row">
+              <div class="progress-track complete"><span style="width:100%"></span></div>
+              <span>5/5</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="lesson-card" data-topic="materials">
+          <div class="lesson-preview preview-materials">
+            <div class="orb orb-yellow"></div>
+            <div class="orb orb-blue"></div>
+            <div class="cube shape-purple"></div>
+            <div class="cylinder shape-coral"></div>
+            <span class="status-badge new">New</span>
+          </div>
+          <div class="lesson-content">
+            <p class="lesson-category">Materials</p>
+            <h3>Everyday materials</h3>
+            <div class="progress-row">
+              <div class="progress-track"><span style="width:16%"></span></div>
+              <span>1/6</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="lesson-card" data-topic="space">
+          <div class="lesson-preview preview-space">
+            <div class="space-planet"></div>
+            <div class="space-ring"></div>
+            <div class="space-rocket">
+              <span class="rocket-window"></span>
+              <span class="rocket-flame"></span>
+            </div>
+            <span class="status-badge new">New</span>
+          </div>
+          <div class="lesson-content">
+            <p class="lesson-category">Space</p>
+            <h3>Our solar system</h3>
+            <div class="progress-row">
+              <div class="progress-track"><span style="width:0%"></span></div>
+              <span>0/6</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="section-heading">
+        <div>
+          <p class="video-eyebrow">Watch and learn</p>
+          <h2>Topic videos</h2>
+        </div>
+      </div>
+
+      <div class="video-grid">
+        <button class="video-card" type="button" data-video="plants" aria-label="Play Plants video">
+          <span class="video-thumbnail video-plants">
+            <span class="video-duration">0:20</span>
+            <span class="video-play">▶</span>
+          </span>
+          <span class="video-details">
+            <span class="video-topic">Plants</span>
+            <strong>How plants grow</strong>
+          </span>
+        </button>
+
+        <button class="video-card" type="button" data-video="animals" aria-label="Play Animals video">
+          <span class="video-thumbnail video-animals">
+            <span class="video-duration">0:20</span>
+            <span class="video-play">▶</span>
+          </span>
+          <span class="video-details">
+            <span class="video-topic">Animals</span>
+            <strong>Animal habitats</strong>
+          </span>
+        </button>
+
+        <button class="video-card" type="button" data-video="materials" aria-label="Play Materials video">
+          <span class="video-thumbnail video-materials">
+            <span class="video-duration">0:20</span>
+            <span class="video-play">▶</span>
+          </span>
+          <span class="video-details">
+            <span class="video-topic">Materials</span>
+            <strong>Materials all around us</strong>
+          </span>
+        </button>
+
+        <button class="video-card" type="button" data-video="space" aria-label="Play Space video">
+          <span class="video-thumbnail video-space">
+            <span class="video-duration">0:20</span>
+            <span class="video-play">▶</span>
+          </span>
+          <span class="video-details">
+            <span class="video-topic">Space</span>
+            <strong>A trip through space</strong>
+          </span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoTitle" hidden>
+    <div class="video-backdrop"></div>
+    <div class="video-player">
+      <button class="video-close" type="button" id="videoClose" aria-label="Close video">×</button>
+      <div class="video-stage" id="videoStage">
+        <video class="mp4-video" id="topicVideo" controls playsinline></video>
+        <div class="stage-scenery"></div>
+        <div class="stage-character" id="stageCharacter"></div>
+        <div class="stage-caption" id="stageCaption">Let's begin!</div>
+      </div>
+      <div class="video-controls">
+        <button class="control-play" type="button" id="controlPlay" aria-label="Play video">▶</button>
+        <div class="video-timeline">
+          <span class="timeline-fill" id="timelineFill"></span>
+        </div>
+        <span class="video-time" id="videoTime">0:00 / 0:20</span>
+      </div>
+      <div class="video-info">
+        <p id="videoTopicLabel">Science video</p>
+        <h2 id="videoTitle">Learning video</h2>
+        <a class="video-download" id="videoDownload" href="videos/plants.mp4" download>Download MP4</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
